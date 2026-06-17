@@ -1,0 +1,53 @@
+# ==================== HarmonyOS/OpenHarmony (qq2.0) ====================
+
+# 依赖目录
+/node_modules
+/oh_modules
+
+# 构建产物
+/build
+/.cxx
+/.preview
+/.test
+/outputs
+
+# Hvigor 构建缓存
+/.hvigor/cache
+/.hvigor/dependencyMap
+/.hvigor/outputs
+/.hvigor/report
+
+# ==================== Maven Backend (qq-backend) ====================
+
+# Maven 构建产物
+/target
+
+# ==================== 通用 ====================
+
+# IDE 配置
+/.idea
+*.iml
+*.iws
+*.ipr
+
+# 本地配置（包含本地路径，不应提交）
+local.properties
+
+# 日志文件
+*.log
+*.hilog
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# 签名文件（敏感信息）
+*.p12
+*.pem
+*.key
+
+# 系统文件
+.DS_Store
+Thumbs.db
